@@ -138,15 +138,17 @@ Opção de edição dos contatos gravados.
 
 - O programa deve estar em execução.
 
-### Efeitos Colaterais
-
-- Nenhum
 
 ### Pós-condições:
 
 - O contato foi removido da agenda eletrônica.
 - As informações do contato não estão mais disponíveis para visualização ou edição.
 
+### Efeitos Colaterais
+
+- Nenhum
+
+# Requisitos não Funcionais
 > Descrevem as propriedades do sistema
 
 ## RN01 Linguagens de programação
