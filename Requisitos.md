@@ -70,7 +70,7 @@ Opção de busca dos contatos salvos.
 
 ### Efeitos Colaterais
 
-- Se o usuário informar uma entrada maior do que a esperada no campos, é disparada uma exception.
+- Se o usuário informar uma entrada maior do que a esperada nos campos, é disparada uma exception.
 
 ## RF03 Editar Contato
 
