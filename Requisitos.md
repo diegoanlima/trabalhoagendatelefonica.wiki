@@ -3,13 +3,26 @@
 
 ## RF01 Criar um novo contato
 
+### Função:
+Opção de gravar um novo contato na agenda.
+
 ### Descrição:
 
 - Esse requisito descreve a criação de um novo contato na agenda eletrônica.
 
-### Atores:
+### Entradas:
 
- - **Usuário**: A pessoa que está utilizando a agenda eletrônica.
+- Valores em string's como nome, email e telefone e enum's do tipo de contato(residencial ou celular).
+
+### Origem:
+
+- **Usuário**: A pessoa que está utilizando a agenda eletrônica.
+
+### Saída:
+- Mensagem de sucesso.
+
+### Ação
+- O usuário deve fornecer informações como nome, número de telefone, endereço de e-mail e o tipo de contato(residencial  ou celular)
 
 ### Pré-condições:
 - O programa deve estar em execução.
@@ -18,15 +31,33 @@
 - O novo contato é adicionado à agenda eletrônica.
 - As informações do contato estão disponíveis para visualização e edição.
 
+### Efeitos Colaterais
+
+- Nenhum
+
 ## RF02 Buscar um contato
+
+### Função
+Opção de busca dos contatos salvos.
 
 ### Descrição:
 
-- Este requisito descreve o processo de busca por um contato na agenda eletrônica.
+- Este requisito descreve a busca por um contato na agenda eletrônica.
 
-### Atores:
+### Entradas: 
+
+- número e o nome do contato.
+
+### Origem: 
 
 - **Usuário**: A pessoa que está utilizando a agenda eletrônica.
+
+### Saída:
+- Exibição na tela de todos os contatos que condizem com a busca. 
+
+### Ação:
+
+- O usuário deve realizar a busca por meio de informações como o número e o nome do contato.
 
 ### Pré-condições:
 
@@ -37,15 +68,34 @@
 - As informações do contato selecionado são exibidas para o usuário.
 - O usuário pode visualizar, editar ou excluir as informações do contato.
 
+### Efeitos Colaterais
+
+- Se o usuário informar uma entrada maior do que a esperada no campos, é disparada uma exception.
+
 ## RF03 Editar Contato
+
+### Função:
+
+Opção de edição dos contatos gravados.
 
 ### Descrição:
 
 - Este requisito descreve o processo de edição das informações de um contato na agenda eletrônica.
 
-### Atores:
+### Entradas:
+
+- Valores em string's como nome, email e telefone e enum's do tipo de contato(residencial ou celular).
+
+
+### Origem:
 
 - **Usuário**: A pessoa que está utilizando a agenda eletrônica.
+
+### Saída:
+- Mensagem de sucesso.
+
+### Ação
+- O usuário deve poder editar informações como nome, número de telefone, endereço de e-mail e o tipo de contato(residencial  ou celular) dos contatos gravados.
 
 ### Pré-condições:
 
@@ -56,18 +106,41 @@
 - As informações do contato foram atualizadas na agenda eletrônica.
 - As novas informações do contato estão disponíveis para visualização e edição.
 
+### Efeitos Colaterais
+- Nenhum.
+
+
 ## RF04 Excluir Contato
+
+### Função:
+
+- Opção de excluir os contatos gravados.
+
 ### Descrição:
 
 - Este requisito descreve o processo de remoção de um contato da agenda eletrônica.
 
-### Atores:
+### Entradas:
+
+- O contato e sua confirmação de exclusão de contato.
+
+### Origem:
 
 - **Usuário**: A pessoa que está utilizando a agenda eletrônica.
+
+### Saída:
+- Mensagem de sucesso.
+
+### Ação:
+- O usuário deve escolher o contato e confirmar a sua exclusão através de um botão na tela.
 
 ### Pré-condições:
 
 - O programa deve estar em execução.
+
+### Efeitos Colaterais
+
+- Nenhum
 
 ### Pós-condições:
 
