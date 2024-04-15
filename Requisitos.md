@@ -5,7 +5,7 @@
 
 ### Descrição:
 
-- Esse requisito criação de um novo contato na agenda eletrônica.
+- Esse requisito descreve a criação de um novo contato na agenda eletrônica.
 
 ### Atores:
 
@@ -22,7 +22,7 @@
 
 ### Descrição:
 
-- Este caso de uso descreve o processo de busca por um contato na agenda eletrônica.
+- Este requisito descreve o processo de busca por um contato na agenda eletrônica.
 
 ### Atores:
 
@@ -41,7 +41,7 @@
 
 ### Descrição:
 
-- Este caso de uso descreve o processo de edição das informações de um contato na agenda eletrônica.
+- Este requisito descreve o processo de edição das informações de um contato na agenda eletrônica.
 
 ### Atores:
 
@@ -59,7 +59,7 @@
 ## RF04 Excluir Contato
 ### Descrição:
 
-- Este caso de uso descreve o processo de remoção de um contato da agenda eletrônica.
+- Este requisito descreve o processo de remoção de um contato da agenda eletrônica.
 
 ### Atores:
 
