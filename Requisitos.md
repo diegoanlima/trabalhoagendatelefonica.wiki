@@ -1,28 +1,75 @@
-# Requistos Funcionais
+# Caso de Uso: Criar Novo Contato
+## Descrição:
 
-> Descrevem funcionalidades do sistema.
+- Este caso de uso descreve o processo de criação de um novo contato na agenda eletrônica mais informações podem ser encontradas [aqui](https://github.com/diegoanlima/trabalhoagendatelefonica/wiki/Requisitos#rf01-criar-um-novo-contato).
 
-## RF01 Criar um novo contato
-- O sistema deve permitir aos usuários criar novos contatos para adicionar à sua lista de contatos pessoais. Ao criar um novo contato, os usuários devem poder inserir informações como nome, número de telefone, endereço de e-mail e o tipo de contato. Após a criação bem-sucedida do contato, ele deve ser armazenado no em um arquivo .txt e ser acessível para futuras referências e ações, como edição e exclusão.
+## Atores:
 
-## RF02 Buscar um contato
-- O sistema deve fornecer aos usuários a capacidade de buscar contatos existentes em sua lista de contatos pessoais. Os usuários devem poder realizar a busca utilizando critérios como nome ou número de telefone. O sistema deve retornar resultados correspondentes à busca do usuário de maneira rápida e precisa.
+ - **Usuário**: A pessoa que está utilizando a agenda eletrônica.
 
-## RF03 Editar um contato
-- O sistema deve permitir aos usuários editar informações de contatos existentes em sua lista de contatos pessoais. Os usuários devem poder acessar a funcionalidade de edição a partir da visualização dos detalhes de um contato específico. Ao editar um contato, os usuários devem poder modificar qualquer informação associada a esse contato, como nome, número de telefone, endereço de e-mail, entre outros.
+## Pré-condições:
+- O programa deve estar em execução.
 
-## RF04 Excluir um contato
+## Pós-condições:
+- O novo contato é adicionado à agenda eletrônica.
+- As informações do contato estão disponíveis para visualização e edição.
 
-- O sistema deve permitir aos usuários excluir contatos existentes em sua lista de contatos pessoais. Os usuários devem poder acessar a funcionalidade de exclusão a partir da visualização dos detalhes de um contato específico. Ao excluir um contato, o sistema deve remover permanentemente todas as informações associadas a esse contato do sistema.
+# Caso de uso: Buscar um contato
 
-# Requisitos Não Funcionais
+## Descrição:
 
-> Descrevem as propriedades do sistema
+- Este caso de uso descreve o processo de busca por um contato na agenda eletrônica mais informações podem ser encontradas [aqui](https://github.com/diegoanlima/trabalhoagendatelefonica/wiki/Requisitos#rf02-buscar-um-contato).
 
-## RN01 Linguagens de programação
+## Atores:
 
-O sistema deve ser escrito com linguagem C#, utilizando a versão 8.0.101 ou superior do .NET.
+- **Usuário**: A pessoa que está utilizando a agenda eletrônica.
 
-## RN02 Ambiente de Execução
+## Pré-condições:
 
-O sistema deve ser executado em ambiente Microsoft Windows, a partir da versão 10, em equipamento com processador com ao menos dois núcleos, 1GHz de frequência, 512MB de memória RAM e 4.5GB de espaço livre em disco.
+- O programa deve estar em execução.
+
+## Pós-condições:
+
+- As informações do contato selecionado são exibidas para o usuário.
+- O usuário pode visualizar, editar ou excluir as informações do contato.
+
+# Caso de Uso: Editar Contato
+
+## Descrição:
+
+- Este caso de uso descreve o processo de edição das informações de um contato na agenda eletrônica mais informações podem ser encontradas [aqui](https://github.com/diegoanlima/trabalhoagendatelefonica/wiki/Requisitos#rf03-editar-um-contato).
+
+## Atores:
+
+- **Usuário**: A pessoa que está utilizando a agenda eletrônica.
+
+## Objetivo:
+
+- Modificar as informações de um contato existente na agenda eletrônica.
+
+## Pré-condições:
+
+- O programa deve estar em execução.
+
+## Pós-condições:
+
+- As informações do contato foram atualizadas na agenda eletrônica.
+- As novas informações do contato estão disponíveis para visualização e edição.
+
+# Caso de Uso: Excluir Contato
+## Descrição:
+
+- Este caso de uso descreve o processo de remoção de um contato da agenda eletrônica mais informações podem ser encontradas [aqui](https://github.com/diegoanlima/trabalhoagendatelefonica/wiki/Requisitos#rf04-excluir-um-contato).
+
+## Atores:
+
+- **Usuário**: A pessoa que está utilizando a agenda eletrônica.
+
+## Pré-condições:
+
+- O programa deve estar em execução.
+
+## Pós-condições:
+
+- O contato foi removido da agenda eletrônica.
+- As informações do contato não estão mais disponíveis para visualização ou edição.
