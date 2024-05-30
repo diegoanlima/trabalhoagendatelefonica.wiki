@@ -1,4 +1,4 @@
-## Documentação - Pacotes e Classes
+## Pacotes e Classes
 
 **Pacotes**
 
