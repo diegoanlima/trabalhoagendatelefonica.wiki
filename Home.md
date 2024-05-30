@@ -5,3 +5,4 @@ Esta é uma solução simples e fácil que permite o gerenciamento de uma rede d
 - [Diagrama de Implantação](https://github.com/diegoanlima/trabalhoagendatelefonica/wiki/Diagrama-de-Implanta%C3%A7%C3%A3o)
 - [Diagrama de Classes](https://github.com/diegoanlima/trabalhoagendatelefonica/wiki/Diagrama-de-classes)
 - [Dicionário de Dados](https://github.com/diegoanlima/trabalhoagendatelefonica/wiki/Dicion%C3%A1rio-de-Dados)
+- [Tecnologias](https://github.com/diegoanlima/trabalhoagendatelefonica/wiki/Tecnologias)
