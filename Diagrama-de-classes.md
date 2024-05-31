@@ -1,3 +1,7 @@
+**Diagrama de Classes:**
+
+![image](https://github.com/diegoanlima/trabalhoagendatelefonica/assets/89266765/afc252d4-6492-461b-9742-d1da9cb45c11)
+
 ## Pacotes e Classes
 
 **Pacotes**
@@ -74,6 +78,3 @@ A classe `MainForm` representa a interface principal do aplicativo. Ela permite 
 * **`ExcluirContatoButton_Click()`:** Este método é executado quando o usuário clica no botão "Excluir". Ele remove o contato selecionado da lista de contatos.
 * **`EditarContatoButton_Click()`:** Este método é executado quando o usuário clica no botão "Editar". Ele atualiza o contato selecionado com as informações dos campos de texto.
 
-**Diagrama de Classes:**
-
-![image](https://github.com/diegoanlima/trabalhoagendatelefonica/assets/89266765/afc252d4-6492-461b-9742-d1da9cb45c11)
